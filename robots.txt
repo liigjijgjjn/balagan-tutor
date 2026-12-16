@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liigjijgjjn.github.io/balagan-tutor/sitemap.xml
